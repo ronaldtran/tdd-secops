@@ -1,0 +1,25 @@
+[
+  {
+    "TenantId": "54b708be-a187-41a9-bb08-c8f8d95d5e2f",
+    "SourceSystem": "OpsManager",
+    "TimeGenerated": "2025-02-24T14:30:00.000Z",
+    "Source": "Microsoft-Windows-Sysmon",
+    "EventLog": "Microsoft-Windows-Sysmon/Operational",
+    "Computer": "dc1-mon",
+    "EventLevel": 4,
+    "EventLevelName": "Information",
+    "ParameterXml": "<Param>-</Param><Param>2025-02-24 14:30:00.000</Param><Param>{12345678-90ab-cdef-1234-567890abcdef}</Param><Param>4321</Param><Param>C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe</Param><Param>10.0.16299.15</Param><Param>-</Param><Param>Windows PowerShell</Param><Param>Microsoft Corporation</Param><Param>-</Param><Param>-</Param><Param>C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe</Param><Param>C:\\Windows\\system32\\</Param><Param>NT AUTHORITY\\SYSTEM</Param><Param>{abcdef12-3456-7890-abcd-ef1234567890}</Param><Param>0x1f4</Param><Param>0</Param><Param>System</Param><Param>MD5=9F5FABCDB0C2E80B4843515E1D18424B,SHA256=56A98D8F4C8E2465F0247A1AFC169FD209E3DC8F1B77C0558F1E2F1E920B3629,IMPHASH=D41D8CD98F00B204E9800998ECF8427E</Param><Param>{00000000-0000-0000-0000-000000000000}</Param><Param>1234</Param><Param>-</Param><Param>-</Param><Param>-</Param>",
+    "EventData": "<DataItem Type='System.XmlData' time='2025-02-24T14:30:00.000Z' sourceHealthServiceId='1f1a93bd-0db8-40a2-87fb-7c7c5393226e'><EventData xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><Data Name='RuleName'>-</Data><Data Name='UtcTime'>2025-02-24 14:30:00.000</Data><Data Name='ProcessGuid'>{12345678-90ab-cdef-1234-567890abcdef}</Data><Data Name='ProcessId'>4321</Data><Data Name='Image'>C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe</Data><Data Name='FileVersion'>10.0.16299.15</Data><Data Name='Description'>-</Data><Data Name='Product'>Windows PowerShell</Data><Data Name='Company'>Microsoft Corporation</Data><Data Name='OriginalFileName'>-</Data><Data Name='CommandLine'>powershell.exe -noprofile -encodedCommand \"JABlAHgAcABvAHIAdAAxAD0AIgAlAGIAZQBpAGEAIAAxACAAYQBiAGMAYwBkACIAOwBgUA==\" ^%^ -Command ^%% -NoP ` -W hidden ` echo ^ this is a test</Data><Data Name='CurrentDirectory'>C:\\Windows\\system32\\</Data><Data Name='User'>NT AUTHORITY\\SYSTEM</Data><Data Name='LogonGuid'>{abcdef12-3456-7890-abcd-ef1234567890}</Data><Data Name='LogonId'>0x1f4</Data><Data Name='TerminalSessionId'>0</Data><Data Name='IntegrityLevel'>System</Data><Data Name='Hashes'>MD5=9F5FABCDB0C2E80B4843515E1D18424B,SHA256=56A98D8F4C8E2465F0247A1AFC169FD209E3DC8F1B77C0558F1E2F1E920B3629,IMPHASH=D41D8CD98F00B204E9800998ECF8427E</Data><Data Name='ParentProcessGuid'>{00000000-0000-0000-0000-000000000000}</Data><Data Name='ParentProcessId'>1234</Data><Data Name='ParentImage'>-</Data><Data Name='ParentCommandLine'>-</Data><Data Name='ParentUser'>-</Data></EventData></DataItem>",
+    "EventID": 1,
+    "RenderedDescription": "Process Create: RuleName: - UtcTime: 2025-02-24 14:30:00.000 ProcessGuid: {12345678-90ab-cdef-1234-567890abcdef} ProcessId: 4321 Image: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe FileVersion: 10.0.16299.15 Description: - Product: Windows PowerShell Company: Microsoft Corporation OriginalFileName: - CommandLine: powershell.exe -noprofile -encodedCommand \"JABlAHgAcABvAHIAdAAxAD0AIgAlAGIAZQBpAGEAIAAxACAAYQBiAGMAYwBkACIAOwBgUA==\" ^%^ -Command ^%% -NoP ` -W hidden ` echo ^ this is a test CurrentDirectory: C:\\Windows\\system32\\ User: NT AUTHORITY\\SYSTEM LogonGuid: {abcdef12-3456-7890-abcd-ef1234567890} LogonId: 0x1f4 TerminalSessionId: 0 IntegrityLevel: System Hashes: MD5=9F5FABCDB0C2E80B4843515E1D18424B,SHA256=56A98D8F4C8E2465F0247A1AFC169FD209E3DC8F1B77C0558F1E2F1E920B3629,IMPHASH=D41D8CD98F00B204E9800998ECF8427E ParentProcessGuid: {00000000-0000-0000-0000-000000000000} ParentProcessId: 1234 ParentImage: - ParentCommandLine: - ParentUser: -",
+    "AzureDeploymentID": "",
+    "Role": "",
+    "EventCategory": 1,
+    "UserName": "S-1-5-18",
+    "Message": "",
+    "MG": "00000000-0000-0000-0000-000000000001",
+    "ManagementGroupName": "AOI-54b708be-a187-41a9-bb08-c8f8d95d5e2f",
+    "Type": "Event",
+    "_ResourceId": "/subscriptions/562db19c-f304-45df-8cc6-e93f7daed8cb/resourcegroups/purplecloud-00o69/providers/microsoft.compute/virtualmachines/dc1"
+  }
+]
